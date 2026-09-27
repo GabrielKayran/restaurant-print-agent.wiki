@@ -1,0 +1,1 @@
+GKFood (denominado *RestaurantOS* no Trabalho de Conclusão de Curso) · [API](https://github.com/GabrielKayran/restaurant-management-api/wiki) · [Front](https://github.com/GabrielKayran/restaurant-management-front/wiki) · [Agente de Impressão](https://github.com/GabrielKayran/restaurant-print-agent/wiki)
